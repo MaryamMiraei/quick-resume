@@ -1,19 +1,14 @@
-import Header from '../components/Header'
-import { Outlet } from 'react-router'
-import Footer from '../components/Footer'
+import Header from "../components/Header";
+import { Outlet } from "react-router";
+import Footer from "../components/Footer";
 
 const MainLayout = () => {
   return (
     <div>
-        <Header />
-        <Outlet />
+      <Header />
+      <Outlet />
+    </div>
+  );
+};
 
-
-
-
-
-++++.0..0    </div>
-  )
-}
-
-export default MainLayout
+export default MainLayout;
