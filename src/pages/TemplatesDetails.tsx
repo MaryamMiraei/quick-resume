@@ -1,10 +1,9 @@
-import { Link, NavLink, useParams } from "react-router";
+import { Link } from "react-router";
 import FillProfile from "../components/FillProfile";
 import { DataProvider } from "../components/DataProfile";
 import Template1 from "../components/Template1";
 
 const TemplatesDetails = () => {
-  const { id } = useParams();
   return (
     <div className="flex flex-col gap5">
       <div>
