@@ -61,7 +61,7 @@ function Home() {
         {/* Right Side */}
         <div className="flex flex-col justify-center items-center">
           {/* Button */}
-          <img src="src\assets\home-logo.3452f3793afaa0470f77.png" alt="" className="size-[512px]" />
+          <img src="/home-logo.3452f3793afaa0470f77.png" alt="home image" className="size-[512px]" />
           <Link
             to="/templates"
             className="mx-auto mt-10 flex h-[32px] w-full items-center justify-center rounded-full bg-[#4d9e9f] text-[12px] font-semibold text-white transition hover:bg-[#3d8889]"

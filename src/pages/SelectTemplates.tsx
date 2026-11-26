@@ -3,23 +3,23 @@ import { Link } from "react-router";
 const templates = [
   {
     id: 1,
-    image: "src/assets/template-1.png",
+    image: "/template-1.png",
   },
   {
     id: 2,
-    image: "src/assets/template-2.jpg",
+    image: "/template-2.jpg",
   },
   {
     id: 3,
-    image: "src/assets/template-3.jpg",
+    image: "/template-3.jpg",
   },
   {
     id: 4,
-    image: "src/assets/template-4.svg",
+    image: "/template-4.svg",
   },
   {
     id: 5,
-    image: "src/assets/template-5.jpg",
+    image: "/template-5.jpg",
   },
 ];
 
@@ -68,6 +68,7 @@ const SelectTemplates = () => {
                   duration-300
                   group-hover:scale-[1.02]
                 "
+                alt="template"
               />
             </Link>
           ))}

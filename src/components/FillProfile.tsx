@@ -1,5 +1,4 @@
 import { useData } from "./DataProfile";
-import avatar from "../assets/img_avatar.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faTrashAlt } from "@fortawesome/free-solid-svg-icons";
 import ToggleBtn from "./ToggleBtn";
@@ -55,7 +54,11 @@ const FillProfile = () => {
             />
           </label>
           <div className="w-20 h-20  flex items-center justify-center">
-            <img src={avatar} alt="avatar" className="rounded-2xl" />
+            <img
+              src={"/img_avatar.png"}
+              alt="avatar"
+              className="rounded-2xl"
+            />
           </div>
         </div>
         <div className="flex flex-col gap-2 mt-2">

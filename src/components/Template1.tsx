@@ -1,5 +1,4 @@
 import { useData } from "./DataProfile";
-import avatar from "../assets/img_avatar.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faEnvelope,
@@ -23,8 +22,8 @@ const Template1 = () => {
         </div>
         <div>
           <img
-            src={data.image || avatar}
-            alt=""
+            src={data.image || "/img_avatar.png"}
+            alt="template"
             className="size-40 rounded-full shadow-2xl"
           />
         </div>
